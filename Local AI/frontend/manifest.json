@@ -1,0 +1,13 @@
+{
+  "name": "Dan AI",
+  "short_name": "Dan AI",
+  "description": "A private local AI chat interface",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "icons": [
+    {"src": "../images/DanAI-logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
